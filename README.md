@@ -58,6 +58,3 @@ swipl -g run_tests -t halt matching_tests.pl
 - Scanned (image-only) PDFs are not supported.
 - This is an educational project and should not be used for real hiring decisions.
 
-## Team
-
-Walaa Elabasy & Team
